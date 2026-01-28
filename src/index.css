@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*Stitch */
+@layer components {
+  .glass-panel {
+    @apply bg-[#141923]/40 backdrop-blur-xl border border-white/10;
+  }
+  
+  .icon-glow {
+    filter: drop-shadow(0 0 8px rgba(37, 140, 244, 0.5));
+  }
+  
+  .text-neon {
+    text-shadow: 0 0 10px rgba(37, 140, 244, 0.6);
+  }
+}
+
+body {
+  background-color: #050505;
+  color: white;
+  font-family: 'Space Grotesk', sans-serif;
+  background-image: 
+    linear-gradient(to bottom, rgba(5,5,5,0.3), rgba(5,5,5,0.8), #050505),
+    url('https://images.unsplash.com/photo-1534224039826-c7a0eda0e6b3?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
